@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shafin Ahmed · Portfolio</title>
+  <meta name="claude:search" content="A personal portfolio site for a computer science student, with projects, skills, a timeline of the learning journey, certificates and events. Visitors filter everything by area such as data and machine learning or web development, open certificates in a viewer and switch light or dark theme. Warm paper and forest-green look with serif headings, like a personal developer homepage or resume site." />
+  <meta name="description" content="Shafin Ahmed, CSE undergraduate at Daffodil International University. Projects in machine learning, data analytics, compilers and the web, plus certificates, events and the journey so far." />
+  <meta property="og:title" content="Shafin Ahmed · Portfolio" />
+  <meta property="og:description" content="Projects, skills, certificates and the journey so far." />
+  <meta property="og:image" content="img/shafin.webp" />
+  <meta name="theme-color" content="#F6F1E8" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#111917" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = 'light'; }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-in">
+      <a class="mark" href="#top" aria-label="Back to top">shafin<span>.</span></a>
+      <nav class="nav" id="nav" aria-label="Sections"></nav>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch between light and dark">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-text">
+        <p class="eyebrow reveal" id="heroRole"></p>
+        <h1 class="reveal" id="heroTitle"></h1>
+        <p class="lead reveal" id="heroIntro"></p>
+        <div class="hero-links reveal" id="heroLinks"></div>
+        <dl class="stats reveal" id="stats"></dl>
+      </div>
+      <figure class="hero-photo reveal" id="heroPhoto"></figure>
+    </section>
+
+    <div class="filter-wrap wrap reveal" id="filterWrap">
+      <p class="filter-q">What are you curious about?</p>
+      <div class="chips" id="chips" role="group" aria-label="Filter by area"></div>
+    </div>
+
+    <section class="section wrap" id="now" data-section="Now"></section>
+    <section class="section wrap" id="projects" data-section="Projects"></section>
+    <section class="section wrap" id="skills" data-section="Skills"></section>
+    <section class="section wrap" id="journey" data-section="Journey"></section>
+    <section class="section wrap" id="certificates" data-section="Certificates"></section>
+    <section class="section wrap" id="events" data-section="Events"></section>
+    <section class="section wrap" id="courses" data-section="Notes"></section>
+    <section class="section wrap contact" id="contact" data-section="Contact"></section>
+  </main>
+
+  <footer class="footer wrap" id="footer"></footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Certificate">
+    <button class="lb-close" id="lbClose" type="button" aria-label="Close">×</button>
+    <img id="lbImg" alt="" />
+    <p id="lbCap"></p>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
