@@ -19,7 +19,7 @@ window.PORTFOLIO = {
     location: "Dhaka, Bangladesh",
     // Big line at the top. Wrap one word in *stars* to highlight it.
     headline: "I learn by *building* things.",
-    photo: "img/shafin.webp?v=3",
+    photo: "img/shafin.webp?v=4",
     // One or two sentences, in your own voice.
     intro: "A compiler that shows its own work, a dashboard out of three years of job-fair data, a few machine learning models I had to be honest about. Right now I'm going deeper into machine learning and NLP, and keeping everything I learn in public.",
     // Add your email here when you want it shown, e.g. "you@example.com"
