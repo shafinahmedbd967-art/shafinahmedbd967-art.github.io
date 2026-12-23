@@ -213,6 +213,7 @@ window.PORTFOLIO = {
       date: "2026-04",
       areas: ["software", "graphics"],
       stack: ["JavaScript", "HTML", "CSS"],
+            live: "https://shafinahmedbd967-art.github.io/focusflow/",
       repo: "https://github.com/shafinahmedbd967-art/focusflow"
     },
     {
